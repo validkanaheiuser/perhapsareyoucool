@@ -1,0 +1,9 @@
+Package: com.wallmark.wmnetlog
+Name: wmnetlog
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: Dedicated NSURLSession and WKWebView full request/header/cookie/response logger for Walmart iOS
+Maintainer: kanahei
+Author: kanahei
+Section: Tweaks
+Depends: firmware (>= 15.0)
